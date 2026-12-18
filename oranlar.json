@@ -1,19 +1,13 @@
 {
   "kaynak": "TCMB EVDS - ağırlıklı ortalama faizler (yıllık, basit) ve TÜFE",
-  "hafta": "04-12-2026",
-  "guncelleme": "2026-12-17",
+  "hafta": "11-12-2026",
+  "guncelleme": "2026-12-18",
   "yillik": {
-    "ihtiyac": 60.6,
-    "tasit": 47.79,
-    "konut": 41.1
+    "ihtiyac": 61.04,
+    "tasit": 45.42,
+    "konut": 41.34
   },
   "gecmis": [
-    {
-      "ihtiyac": 63.94,
-      "tasit": 49.16,
-      "konut": 39.72,
-      "hafta": "12-06-2026"
-    },
     {
       "ihtiyac": 63.8,
       "tasit": 49.38,
@@ -163,16 +157,22 @@
       "tasit": 47.79,
       "konut": 41.1,
       "hafta": "04-12-2026"
+    },
+    {
+      "ihtiyac": 61.04,
+      "tasit": 45.42,
+      "konut": 41.34,
+      "hafta": "11-12-2026"
     }
   ],
   "mevduat": {
-    "1ay": 43.16,
-    "3ay": 43.73,
-    "6ay": 42.0,
-    "1yil": 41.88,
-    "1yil_ustu": 34.9
+    "1ay": 43.44,
+    "3ay": 44.04,
+    "6ay": 42.89,
+    "1yil": 41.04,
+    "1yil_ustu": 37.74
   },
-  "mevduat_hafta": "04-12-2026",
+  "mevduat_hafta": "11-12-2026",
   "tufe_yillik": 30.08,
   "tufe_ay": "2026-11"
 }
